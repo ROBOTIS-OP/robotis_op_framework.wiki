@@ -1,0 +1,54 @@
+= Installation =
+**Note: this is a preliminary version.**
+
+==Linux Ubuntu==
+For using ROS on a Notebook or Desktop PC we recommend Ubuntu 14.04 LTS. This operating system is free, can be installed besides or Windows or Mac OS and it’s well tested for the use with ROS. 
+*Download [[http://www.ubuntu.com/download/desktop/ | Ubuntu 14.04 LTS ]]
+*Create a bootable DVD [[http://www.ubuntu.com/download/desktop/burn-a-dvd-on-windows | bootable DVD]] or [[http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows | USB Drive]]
+*[[http://www.ubuntu.com/download/desktop/install-ubuntu-desktop | Install Ubuntu 14.04]] on the PC 
+
+== ROS ==
+Now, you can install [[http://wiki.ros.org/indigo/Installation/Ubuntu | ROS Indigo]]. Therefore, run the following commands in the terminal
+{{{
+#!bash
+
+sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu trusty main" > /etc/apt/sources.list.d/ros-latest.list'
+wget https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -O - | sudo apt-key add -
+sudo apt-get update
+sudo apt-get install ros-indigo-desktop-full
+sudo apt-get install git ros-indigo-desktop-full ros-indigo-gazebo-ros ros-indigo-gazebo-plugins ros-indigo-gazebo-ros ros-indigo-gazebo-ros-control ros-indigo-hector-gazebo ros-indigo-hector-gazebo-plugins ros-indigo-effort-controllers ros-indigo-joint-state-controller ros-indigo-joint-state-publisher ros-indigo-turtlebot-teleop
+sudo rosdep init
+rosdep update
+echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+sudo apt-get install python-rosinstall
+}}}
+Afterwards, create a [[http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment#Create_a_ROS_Workspace | Catkin Workspace]]:
+{{{
+#!bash
+
+mkdir -p ~/catkin_ws/src
+cd ~/catkin_ws/src
+catkin_init_workspace
+cd ~/catkin_ws/
+catkin_make
+echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+}}}
+
+Now, you can install the ROBOTIS OP 2 ROS packages:
+
+{{{
+#!shell
+cd ~/catkin_ws/src
+git clone https://github.com/ROBOTIS-OP/robotis_op_common.git
+git clone https://github.com/ROBOTIS-OP/robotis_op_launch.git
+git clone https://github.com/ROBOTIS-OP/robotis_op_simulation.git
+git clone https://github.com/ROBOTIS-OP/robotis_op_teleop.git
+cd ..
+catkin_make
+}}}
+
+
+Now you can [[simulate the Robotis OP2 in Gazebo]].
+If you want to control the real robot, you have to [[Installation of ROS on the robot | install ROS on the robot]] and [[setup the network]].
