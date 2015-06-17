@@ -1,4 +1,4 @@
-ROBOTIS OP2
+= ROBOTIS OP2 =
 
 ROS Software Maintainer:  [[ROBOTIS|http://en.robotis.com/]]
 
