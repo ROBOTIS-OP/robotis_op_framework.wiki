@@ -8,7 +8,7 @@ For using ROS on a Notebook or Desktop PC we recommend Ubuntu 14.04 LTS. This op
 *[[Install Ubuntu 14.04 | http://www.ubuntu.com/download/desktop/install-ubuntu-desktop]] on the PC 
 
 == ROS ==
-Now, you can install [[ROS Indigo | [http://wiki.ros.org/indigo/Installation/Ubuntu]]. Therefore, run the following commands in the terminal
+Now, you can install [[ROS Indigo | http://wiki.ros.org/indigo/Installation/Ubuntu]]. Therefore, run the following commands in the terminal
 {{{
 #!bash
 
