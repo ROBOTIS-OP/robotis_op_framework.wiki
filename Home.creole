@@ -20,13 +20,13 @@ A complete list of tutorials can be found under [[robotis_op/tutorials | tutoria
 
 == Library Overview ==
 === Basic Configuration ===
-||'''Component''' ||'''ROS package/stack''' ||
+||**Component** ||**ROS package/stack** ||
 ||Robot model (URDF) ||[[robotis_op_description]] ||
 ||Robotis Framework ||[[robotis_op_framework]] ||
 
 
 === Hardware Drivers and Simulation ===
-||'''Component''' ||''ROS package/stack'' ||
+||**Component** ||**ROS package/stack** ||
 ||Actuator Drivers ||[[robotis_op_ros_control]] ||
 ||Camera Driver ||[[robotis_op_camera]] ||
 ||Simulation ||[[robotis_op_gazebo]] ||
