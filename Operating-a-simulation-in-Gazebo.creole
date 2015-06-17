@@ -15,4 +15,4 @@ To start the walking demo
 rosrun darwin_gazebo walker_demo.py
 }}}
 
-Furthermore, you can control the robot similar to the real robot (see [[controlling the real robot | https://github.com/ROBOTIS-OP/robotis_op_framework/wiki/Operating-the-robot]
+Furthermore, you can control the robot similar to the real robot (see [[controlling the real robot | https://github.com/ROBOTIS-OP/robotis_op_framework/wiki/Operating-the-robot]]
