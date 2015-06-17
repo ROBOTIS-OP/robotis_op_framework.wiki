@@ -10,10 +10,10 @@ ROBOTIS OP2 is a new version of of ROBOTIS OP that was formerly known as DARwIn-
 
 The ROS driver essentially wraps the needed parts of the ROBOTIS Framework and makes it available in ROS. It also provides a complete robot model (URDF).
 
-If you are new to the Robotis OP2, we recommend starting with the [[http://support.robotis.com/en/techsupport_eng.htm#product/robotis-op2/introduction/what_is_robotis_op2.htm|Robotis OP2 e-Manual]].
+If you are new to the Robotis OP2, we recommend starting with the [[Robotis OP2 e-Manual | http://support.robotis.com/en/techsupport_eng.htm#product/robotis-op2/introduction/what_is_robotis_op2.htm]].
 
 == Community ==
-A community page for the OP2 will follow soon. Preliminary use [[http://www.robotsource.org/bs/bd.php?bt=forum_Darwin|ROBOTIS OP Forum]]
+A community page for the OP2 will follow soon. Preliminary use [[ROBOTIS OP Forum |http://www.robotsource.org/bs/bd.php?bt=forum_Darwin]]
 
 == Tutorials ==
 A complete list of tutorials can be found under [[robotis_op/tutorials | tutorials]]. This includes the installation, startup and further advanced instructions how to connect ROS with your Robotis OP2.
