@@ -3,12 +3,12 @@
 
 ==Linux Ubuntu==
 For using ROS on a Notebook or Desktop PC we recommend Ubuntu 14.04 LTS. This operating system is free, can be installed besides or Windows or Mac OS and it’s well tested for the use with ROS. 
-*Download [[http://www.ubuntu.com/download/desktop/ | Ubuntu 14.04 LTS ]]
-*Create a bootable DVD [[http://www.ubuntu.com/download/desktop/burn-a-dvd-on-windows | bootable DVD]] or [[http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows | USB Drive]]
-*[[http://www.ubuntu.com/download/desktop/install-ubuntu-desktop | Install Ubuntu 14.04]] on the PC 
+*Download [[Ubuntu 14.04 LTS  | http://www.ubuntu.com/download/desktop/]]
+*Create a bootable DVD [[bootable DVD | http://www.ubuntu.com/download/desktop/burn-a-dvd-on-windows]] or [[USB Drive | http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows]]
+*[[Install Ubuntu 14.04 | http://www.ubuntu.com/download/desktop/install-ubuntu-desktop]] on the PC 
 
 == ROS ==
-Now, you can install [[http://wiki.ros.org/indigo/Installation/Ubuntu | ROS Indigo]]. Therefore, run the following commands in the terminal
+Now, you can install [ROS Indigo | [http://wiki.ros.org/indigo/Installation/Ubuntu]]. Therefore, run the following commands in the terminal
 {{{
 #!bash
 
@@ -23,7 +23,7 @@ echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 sudo apt-get install python-rosinstall
 }}}
-Afterwards, create a [[http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment#Create_a_ROS_Workspace | Catkin Workspace]]:
+Afterwards, create a [[Catkin Workspace | http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment#Create_a_ROS_Workspace ]]:
 {{{
 #!bash
 
