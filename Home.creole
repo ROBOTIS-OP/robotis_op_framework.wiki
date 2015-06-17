@@ -1,4 +1,5 @@
 = ROBOTIS OP2 =
+{{http://cdn3.bigcommerce.com/s-76o5u/products/351/images/820/ROBOTIS_OP2_tn_1__92009.1428553034.1280.1280.jpg?c=2|robotis_op}}
 
 ROS Software Maintainer:  [[ROBOTIS|http://en.robotis.com/]]
 
