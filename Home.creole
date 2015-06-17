@@ -1,9 +1,11 @@
 = ROBOTIS OP2 =
 
-//ROS Software Maintainer:  [[http://en.robotis.com/|ROBOTIS]]//
-{{https://bitbucket.org/repo/KAMrqj/images/2439295264-robotis_op.jpg||align="right",width="15%"}}
+{{https://bitbucket.org/repo/KAMrqj/images/2439295264-robotis_op.jpg|robitsop}}
+
+
+
 = ROBOTIS OP2 =
-''ROS Software Maintainer:  [[http://en.robotis.com/|ROBOTIS]]''
+''ROS Software Maintainer:  [[ROBOTIS|http://en.robotis.com/]]''
 
 
 {{attachment:robotis_op2.jpg||align="right",width="25%"}}
