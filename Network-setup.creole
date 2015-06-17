@@ -1,4 +1,4 @@
-To enable the ROS communication between the OP2 and the notebook, we need to set up a [[http://wiki.ros.org/ROS/NetworkSetup | fully bidirectional passwordless ssh connection ]].
+To enable the ROS communication between the OP2 and the notebook, we need to set up a [[ fully bidirectional passwordless ssh connection | http://wiki.ros.org/ROS/NetworkSetup]].
 
 Connect the PC to the OP2 via LAN.
 First install shh on the notebook.
@@ -44,7 +44,7 @@ Close the connection with
 #!shell
 exit
 }}}
-Furthermore, we need to setup the connection as a [[http://askubuntu.com/questions/46930/how-can-i-set-up-password-less-ssh-login|passwordless ssh]]. Run in the terminal
+Furthermore, we need to setup the connection as a [[passwordless ssh | http://askubuntu.com/questions/46930/how-can-i-set-up-password-less-ssh-login]]. Run in the terminal
 {{{
 #!shell
 ssh-keygen
