@@ -1,111 +1,47 @@
-==Launching the robot==
+= ROBOTIS OP2 =
 
-If necessary, connect to the running OP2 
-{{{
-#!shell
-ssh robotisop2@robotisop2
-}}}
-
-First we need to kill the default demo program to free the hardware. Run in a terminal on the OP2.
-{{{
-#!shell
-sudo killall demo
-}}}
-Afterwards we can launch the ROS interface (Attention: Depending on the setting, the robot might stand up)
-{{{
-#!shell
-roslaunch robotis_op_onboard_launch robotis_op_whole_robot.launch 
-}}}
-Check the ROS_MASTER_URI in terminal output (default: ROS_MASTER_URI=http://robotisop2-PICO-CV01:11311/).
-
-If the robot gets stuck during the launching, kill the process(ctrl+c), reset the actuators and call roslaunch again.
-
-==Monitoring on the Notebook==
-Use the OP2 ROS_MASTER_URI from OP2. Run in a terminal on a PC.
-{{{
-#!shell
-export ROS_MASTER_URI=http://robotisop2-PICO-CV01:11311/
-}}}
-Start RViz
-{{{
-#!shell
-
-roslaunch robotis_op_ui_launch robotis_op_rviz.launch 
-}}}
-
-In the RViz control panel on the left side you can change “Fixed Frame” from “MP_BODY” to “world” to use the IMU orientation as reference frame for the robot.
-
-==Operating the robot==
-===Low-level operation===
-The robot can be operated by sending messages on topics. If you haven't heard about topics, nodes and messages, have a look at the [[ROS tutorials|http://wiki.ros.org/ROS/Tutorials ]]. To see all available topics
-{{{
-#!shell
-rostopic list
-}}}
-To get more information about a topic **rostopic info TOPIC_NAME**
-
-Example
-{{{
-#!shell
-rostopic info /robotis_op/cmd_vel 
-}}}
+ROS Software Maintainer:  [[ROBOTIS|http://en.robotis.com/]]
 
 
-All topics starting with /robotis_op/ are related to the Robotis OP2.
 
-**/robotis_op/j_*/command** command a joint position (radian) to the corresponding actuator
+ROBOTIS OP2 is an affordable, miniature-humanoid-robot platform with advanced computational power, sophisticated sensors, high payload capacity, and dynamic motion ability to enable many exciting research, education and outreach activities.
 
-Example
-{{{
-#!shell
-rostopic pub /robotis_op/j_shoulder_r_position_controller/command std_msgs/Float64 "data: 0.8" 
-}}}
-**/robotis_op/enable_walking** enables walking
+ROBOTIS OP2 is a new version of of ROBOTIS OP that was formerly known as DARwIn-OP.
 
-Example
-{{{
-#!shell
-rostopic pub /robotis_op/enable_walking std_msgs/Bool "data: true" 
-}}}
-**/robotis_op/cmd_vel** sets the walking velocity and direction
+The ROS driver essentially wraps the needed parts of the ROBOTIS Framework and makes it available in ROS. It also provides a complete robot model (URDF).
 
-Example
-{{{
-#!shell
-rostopic pub /robotis_op/cmd_vel geometry_msgs/Twist  '{linear: {x: 0.5, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.0}}'
-}}}
+If you are new to the Robotis OP2, we recommend starting with the [[Robotis OP2 e-Manual | http://support.robotis.com/en/techsupport_eng.htm#product/robotis-op2/introduction/what_is_robotis_op2.htm]].
 
-/**robotis_op/start_action** start a predefined motion sequence
+== Community ==
+A community page for the OP2 will follow soon. Preliminary use [[ROBOTIS OP Forum |http://www.robotsource.org/bs/bd.php?bt=forum_Darwin]]
 
-Example
-{{{
-#!shell
-rostopic pub /robotis_op/start_action std_msgs/Int32 "data: 3" 
-}}}
+== Tutorials ==
+A complete list of tutorials can be found under [[robotis_op/tutorials | tutorials]]. This includes the installation, startup and further advanced instructions how to connect ROS with your Robotis OP2.
+
+== Library Overview ==
+=== Basic Configuration ===
+||**Component** ||**ROS package/stack** ||
+||Robot model (URDF) ||[[robotis_op_description]] ||
+||Robotis Framework ||[[robotis_op_framework]] ||
 
 
-===High-level operation===
-Start the Teleoperation modus
-{{{
-#!shell
-
-roslaunch robotis_op_ui_launch robotis_op_teleop.launch 
-}}}
-Usage instructions will show up in the terminal
+=== Hardware Drivers and Simulation ===
+||**Component** ||**ROS package/stack** ||
+||Actuator Drivers ||[[robotis_op_ros_control]] ||
+||Camera Driver ||[[robotis_op_camera]] ||
+||Simulation ||[[robotis_op_gazebo]] ||
+||Simulation Controller ||[[robotis_op_simulation_control]] ||
 
 
-===Additional Tools===
+=== High-Level Capabilities ===
+||**Component** ||**ROS package/stack** ||
+||Teleop ||[[robotis_op_teleop]] ||
+||Rock Paper Scissors Demo ||[[robotis_op_rock_paper_scissors]] ||
 
 
-Start the rqt_reconfigure GUI to modify parameters while the robot is running
-{{{
-#!shell
-rosrun rqt_reconfigure rqt_reconfigure 
-}}}
-Attention: Be careful when manipulating the control parameters to avoid damage to the robot.
+== Related Repositories ==
+''Have your own OP2 libraries? Feel free to add your ros-pkg repository below.''
 
-Start rqt_graph to get an overview over the currently running nodes.
-{{{
-#!shell
-rqt_graph
-}}}
+ * [[iri_darwin]]
+
+ * [[darwin_gazebo]]
