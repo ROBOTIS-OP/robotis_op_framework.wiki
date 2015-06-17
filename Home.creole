@@ -37,7 +37,7 @@ In the RViz control panel on the left side you can change “Fixed Frame” from
 
 ==Operating the robot==
 ===Low-level operation===
-The robot can be operated by sending messages on topics. If you haven't heard about topics, nodes and messages, have a look at the [[http://wiki.ros.org/ROS/Tutorials | ROS tutorials]]. To see all available topics
+The robot can be operated by sending messages on topics. If you haven't heard about topics, nodes and messages, have a look at the [[ROS tutorials|http://wiki.ros.org/ROS/Tutorials ]]. To see all available topics
 {{{
 #!shell
 rostopic list
