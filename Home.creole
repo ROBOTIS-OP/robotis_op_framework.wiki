@@ -1,14 +1,8 @@
-= ROBOTIS OP2 =
+ROBOTIS OP2
 
-{{https://bitbucket.org/repo/KAMrqj/images/2439295264-robotis_op.jpg|robitsop}}
-
-
-
-= ROBOTIS OP2 =
-''ROS Software Maintainer:  [[ROBOTIS|http://en.robotis.com/]]''
+ROS Software Maintainer:  [[ROBOTIS|http://en.robotis.com/]]
 
 
-{{attachment:robotis_op2.jpg||align="right",width="25%"}}
 
 ROBOTIS OP2 is an affordable, miniature-humanoid-robot platform with advanced computational power, sophisticated sensors, high payload capacity, and dynamic motion ability to enable many exciting research, education and outreach activities.
 
