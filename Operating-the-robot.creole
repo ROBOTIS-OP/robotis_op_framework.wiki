@@ -15,7 +15,7 @@ roslaunch robotis_op_onboard_launch robotis_op_whole_robot.launch
 }}}
 Check the ROS_MASTER_URI in terminal output (default: ROS_MASTER_URI=http://robotis:11311/).
 
-Troubleshooting: If the robot gets stuck during the launch, kill the process(ctrl+c), reset the actuators and call roslaunch again.
+**Troubleshooting**: If the robot gets stuck during the launch, kill the process(ctrl+c), reset the actuators and call roslaunch again.
 
 ==Monitoring on the Notebook==
 Use the OP2 ROS_MASTER_URI from OP2. Run in a terminal on a PC.
