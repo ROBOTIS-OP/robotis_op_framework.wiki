@@ -30,6 +30,15 @@ roslaunch robotis_op_ui_launch robotis_op_rviz.launch
 In the RViz control panel on the left side you can change “Fixed Frame” from “MP_BODY” to “world” to use the IMU orientation as reference frame for the robot.
 
 ==Operating the robot==
+
+
+===High-level operation===
+Start the Teleoperation modus
+{{{
+roslaunch robotis_op_ui_launch robotis_op_teleop.launch 
+}}}
+Usage instructions will show up in the terminal
+
 ===Low-level operation===
 The robot can be operated by sending messages on topics. If you haven't heard about topics, nodes and messages, have a look at the [[ROS tutorials|http://wiki.ros.org/ROS/Tutorials ]]. To see all available topics
 {{{
@@ -71,23 +80,13 @@ Example
 rostopic pub /robotis_op/start_action std_msgs/Int32 "data: 3" 
 }}}
 
-
-===High-level operation===
-Start the Teleoperation modus
-{{{
-roslaunch robotis_op_ui_launch robotis_op_teleop.launch 
-}}}
-Usage instructions will show up in the terminal
-
-
 ===Additional Tools===
-
 
 Start the rqt_reconfigure GUI to modify parameters while the robot is running
 {{{
 rosrun rqt_reconfigure rqt_reconfigure 
 }}}
-Attention: Be careful when manipulating the control parameters to avoid damage to the robot.
+**Attention**: Be careful when manipulating the control parameters to avoid damage to the robot.
 
 Start rqt_graph to get an overview over the currently running nodes.
 {{{
