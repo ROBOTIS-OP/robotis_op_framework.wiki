@@ -3,13 +3,12 @@
 
 
 == ROS ==
-The robot is shipped with Ubuntu 12.04 LTS, the latest ROS version supported is [[ROS Hydro | http://wiki.ros.org/hydro/Installation/Ubuntu]]. To install ROS Hydro, run the following commands in the terminal
+The robot is shipped with Ubuntu 12.04 LTS, the latest ROS version supported is [[ROS Hydro | http://wiki.ros.org/hydro/Installation/Ubuntu]]. To install ROS Hydro and the necessary additional packages, run the following commands in the terminal
 {{{
-#!bash
+#!shell
 wget https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -O - | sudo apt-key add -
 sudo apt-get update
 sudo apt-get install ros-hydro-desktop
-NOTE: You may get a prompt about hddtemp when you do the install below: you can safely answer no to the prompt if you are not installing on an actual OP2.
 sudo apt-get install ros-hydro-effort-controllers ros-hydro-joint-state-controller ros-hydro-joint-state-publisher ros-hydro-turtlebot-teleop ros-hydro-controller-manager ros-hydro-imu-sensor-controller  ros-hydro-position-controllers 
 sudo rosdep init
 rosdep update
@@ -23,8 +22,7 @@ sudo apt-get install python-rosinstall
 }}}
 Afterwards, create a [[Catkin Workspace | http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment#Create_a_ROS_Workspace ]]:
 {{{
-#!bash
-
+#!shell
 mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws/src
 catkin_init_workspace
