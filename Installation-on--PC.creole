@@ -10,8 +10,6 @@ For using ROS on a Notebook or Desktop PC we recommend Ubuntu 14.04 LTS. This op
 == ROS ==
 Now, you can install [[ROS Indigo | http://wiki.ros.org/indigo/Installation/Ubuntu]]. Therefore, run the following commands in the terminal
 {{{
-#!bash
-
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu trusty main" > /etc/apt/sources.list.d/ros-latest.list'
 wget https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -O - | sudo apt-key add -
 sudo apt-get update
@@ -25,8 +23,6 @@ sudo apt-get install python-rosinstall
 }}}
 Afterwards, create a [[Catkin Workspace | http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment#Create_a_ROS_Workspace ]]:
 {{{
-#!bash
-
 mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws/src
 catkin_init_workspace
@@ -39,7 +35,6 @@ source ~/.bashrc
 Now, you can install the ROBOTIS OP 2 ROS packages:
 
 {{{
-#!shell
 cd ~/catkin_ws/src
 git clone https://github.com/ROBOTIS-OP/robotis_op_common.git
 git clone https://github.com/ROBOTIS-OP/robotis_op_launch.git
@@ -50,5 +45,5 @@ catkin_make
 }}}
 
 
-Now you can [[simulate the Robotis OP2 in Gazebo]].
-If you want to control the real robot, you have to [[Installation of ROS on the robot | install ROS on the robot]] and [[setup the network]].
+Now you can [[simulate the Robotis OP2 in Gazebo | Operating a simulation in Gazebo]].
+If you want to control the real robot, you have to [[Installation of ROS on the robot | Installation on ROBOTIS OP2]] and [[setup the network | Network setup]].
