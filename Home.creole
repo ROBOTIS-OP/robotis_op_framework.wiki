@@ -22,22 +22,21 @@ A complete list of tutorials can be found under [[robotis_op/tutorials | tutoria
 == Library Overview ==
 === Basic Configuration ===
 ||**Component** ||**ROS package/stack** ||
-||Robot model (URDF) ||[[robotis_op_description]] ||
-||Robotis Framework ||[[robotis_op_framework]] ||
+||Robot model (URDF) ||[[robotis_op_description | https://github.com/ROBOTIS-OP/robotis_op_description]] ||
+||Robotis Framework ||[[robotis_op_framework | https://github.com/ROBOTIS-OP/robotis_op_framework]] ||
 
 
 === Hardware Drivers and Simulation ===
 ||**Component** ||**ROS package/stack** ||
-||Actuator Drivers ||[[robotis_op_ros_control]] ||
-||Camera Driver ||[[robotis_op_camera]] ||
-||Simulation ||[[robotis_op_gazebo]] ||
-||Simulation Controller ||[[robotis_op_simulation_control]] ||
+||Actuator Drivers ||[[robotis_op_ros_control | https://github.com/ROBOTIS-OP/robotis_op_ros_control]] ||
+||Camera Driver ||[[robotis_op_camera | https://github.com/ROBOTIS-OP/robotis_op_camera]] ||
+||Simulation ||[[robotis_op_gazebo | https://github.com/ROBOTIS-OP/robotis_op_gazebo]] ||
 
 
 === High-Level Capabilities ===
 ||**Component** ||**ROS package/stack** ||
-||Teleop ||[[robotis_op_teleop]] ||
-||Rock Paper Scissors Demo ||[[robotis_op_rock_paper_scissors]] ||
+||Teleop ||[[robotis_op_teleop | https://github.com/ROBOTIS-OP/robotis_op_teleop]] ||
+||Rock Paper Scissors Demo ||[[robotis_op_rock_paper_scissors | https://github.com/ROBOTIS-OP/robotis_op_rock_paper_scissors]] ||
 
 
 == Related Repositories ==
