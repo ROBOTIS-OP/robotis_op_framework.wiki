@@ -20,7 +20,7 @@ Check the ROS_MASTER_URI in terminal output (default: ROS_MASTER_URI=http://robo
 ==Monitoring on the Notebook==
 Use the OP2 ROS_MASTER_URI from OP2. Run in a terminal on a PC.
 {{{
-export ROS_MASTER_URI=http://robotisop2-PICO-CV01:11311/
+export ROS_MASTER_URI=http://robotis:11311/
 }}}
 Start RViz
 {{{
