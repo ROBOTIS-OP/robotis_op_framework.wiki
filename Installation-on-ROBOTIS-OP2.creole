@@ -30,19 +30,7 @@ echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 }}}
 
-Now, you can clone the [[ROBOTIS OP 2 ROS packages | https://github.com/ROBOTIS-OP]] from Github:
-
-{{{
-cd ~/catkin_ws/src
-git clone https://github.com/ROBOTIS-OP/robotis_op_common.git
-git clone https://github.com/ROBOTIS-OP/robotis_op_launch.git
-git clone https://github.com/ROBOTIS-OP/robotis_op_ros_control.git
-git clone https://github.com/ROBOTIS-OP/robotis_op_framework.git
-git clone https://github.com/ROBOTIS-OP/robotis_op_camera.git
-}}}
-
-Before builing and running the packages we need to set up some configurations.
-* Copy //Finddarwin_lib.cmake// from //~/catkin_ws/src/robotis_op_framework// to ///usr/share/cmake-2.8/Modules// 
+The OP2 ROS packages require real time priority and access to the CM740 board.
 * Run the follwing commands to enable real time priority
 {{{
 echo "ulimit -r 31" >> ~/.bashrc
@@ -55,5 +43,19 @@ sudo usermod -a -G dialout robotis
 }}}
 
 
-Now, you can [[simulate the Robotis OP2 in Gazebo]].
-If you want to control the real robot, you have to [[Installation of ROS on the robot | install ROS on the robot]] and [[setup the network]].
+Now, you can clone the [[ROBOTIS OP 2 ROS packages | https://github.com/ROBOTIS-OP]] from Github:
+
+{{{
+cd ~/catkin_ws/src
+git clone https://github.com/ROBOTIS-OP/robotis_op_common.git
+git clone https://github.com/ROBOTIS-OP/robotis_op_launch.git
+git clone https://github.com/ROBOTIS-OP/robotis_op_ros_control.git
+git clone https://github.com/ROBOTIS-OP/robotis_op_framework.git
+git clone https://github.com/ROBOTIS-OP/robotis_op_camera.git
+}}}
+
+Now we need to copy the CMake find script to the CMake directory .
+* Copy //Finddarwin_lib.cmake// from //~/catkin_ws/src/robotis_op_framework// to ///usr/share/cmake-2.8/Modules// 
+
+If you have [[setup the network | Network setup]]
+Now, you can [[operate the robot | Operating the robot]].
