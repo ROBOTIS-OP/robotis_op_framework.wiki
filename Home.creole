@@ -43,6 +43,6 @@ A complete list of tutorials can be found under [[robotis_op/tutorials | tutoria
 == Related Repositories ==
 ''Have your own OP2 libraries? Feel free to add your ros-pkg repository below.''
 
- * [[iri_darwin]]
+ * [[iri_darwin | http://wiki.iri.upc.edu/index.php/Darwin_installation]]
 
- * [[darwin_gazebo]]
+ * [[darwin_gazebo | http://wiki.ros.org/darwin_gazebo]]
