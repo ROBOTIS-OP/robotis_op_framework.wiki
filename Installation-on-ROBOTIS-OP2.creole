@@ -54,7 +54,13 @@ git clone https://github.com/ROBOTIS-OP/robotis_op_framework.git
 git clone https://github.com/ROBOTIS-OP/robotis_op_camera.git
 }}}
 
-Now we need to copy the CMake find script to the CMake directory .
+We need to copy the CMake find script to the CMake directory .
 * Copy //Finddarwin_lib.cmake// from //~/catkin_ws/src/robotis_op_framework// to ///usr/share/cmake-2.8/Modules// 
+
+Finally, we can build the packages.
+{{{
+cd ~/catkin_ws
+catkin_make
+}}}
 
 If you have already [[setup the network | Network setup]] you can [[operate the robot | Operating the robot]]. Otherwise, [[setup the network | Network setup]] first.
