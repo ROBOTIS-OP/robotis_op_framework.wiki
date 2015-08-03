@@ -43,11 +43,13 @@ git clone https://github.com/ROBOTIS-OP/robotis_op_camera.git
 
 Before builing and running the packages we need to set up some configurations.
 * Copy //Finddarwin_lib.cmake// from //~/catkin_ws/src/robotis_op_framework// to ///usr/share/cmake-2.8/Modules// 
-* Add the follwing line to ///etc/security/limits.conf// to enable real time priority
-
-//robotis                hard    rtprio         31 //
-
-* We need to set the the permission to access the CM740 board. Run the following line in the terminal.
+* Run the follwing commands to enable real time priority
+{{{
+echo "ulimit -r 31" >> ~/.bashrc
+sudo su
+echo "robotis hard rtprio 31" >> /etc/security/limits.conf
+}}}
+* Set the the permission to access the CM740 board. Run the following line in the terminal.
 {{{
 sudo usermod -a -G dialout robotis 
 }}}
