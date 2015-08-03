@@ -50,9 +50,8 @@ Before builing and running the packages we need to set up some configurations.
 
 //robotis                hard    rtprio         31 //
 
-* We need to set the the permission to access the CM740 board.
+* We need to set the the permission to access the CM740 board. Run the following line in the terminal.
 {{{
-#!shell
 sudo usermod -a -G dialout robotis 
 }}}
 
