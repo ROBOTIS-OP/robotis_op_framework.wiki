@@ -32,7 +32,7 @@ echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 }}}
 
-Now, you can clone the ROBOTIS OP 2 ROS packages from Github:
+Now, you can clone the [[ROBOTIS OP 2 ROS packages | https://github.com/ROBOTIS-OP]] from Github:
 
 {{{
 #!shell
