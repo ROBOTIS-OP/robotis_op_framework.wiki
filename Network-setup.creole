@@ -1,14 +1,14 @@
-To enable the ROS communication between the OP2 and the notebook, we need to set up a [[ fully bidirectional passwordless ssh connection | http://wiki.ros.org/ROS/NetworkSetup]].
+To enable the ROS communication between the OP2 and the PC, we need to set up a [[ fully bidirectional passwordless ssh connection | http://wiki.ros.org/ROS/NetworkSetup]].
 
 Connect the PC to the OP2 via LAN.
-First install shh on the notebook.
+First install shh on the PC.
 
 {{{
 sudo apt-get install ssh
 }}}
 
 
-Now you can use ssh to connect the notebook to the OP2  with the username “robotis”(Password 111111) and the IP adress  192.168.123.1. Run on the notebook
+Now you can use ssh to connect the PC to the OP2  with the username “robotis”(Password 111111) and the IP adress  192.168.123.1. Run on the PC
 {{{
 ssh robotis@192.168.123.1
 }}}
@@ -51,4 +51,4 @@ Now, you should be able to log in without any password. Close the connection
 exit
 }}}
 
-After finishing the passwordless ssh setup on the notebook, we need to set up the passwordless ssh on the robot. Repeat the previous step on the OP2 with the IP and the computer name of the Notebook.
+After finishing the passwordless ssh setup on the PC, we need to set up the passwordless ssh on the robot. Repeat the previous step on the OP2 with the IP and the computer name of the PC.
