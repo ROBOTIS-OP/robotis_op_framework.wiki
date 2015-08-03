@@ -2,7 +2,7 @@ Tutorials
 
 [[Installation of ROS on a PC for usage with a ROBOTIS OP2 robot|Installation-on--PC]]
 
-[[Installation on the ROBOTIS OP2 robot|Installation-on-op2]]
+[[Installation on the ROBOTIS OP2 robot|Installation-on-ROBOTIS-OP2]]
 
 [[Network Setup|Network-setup]]
 
