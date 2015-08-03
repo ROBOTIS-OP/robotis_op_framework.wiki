@@ -8,7 +8,7 @@ sudo apt-get install ssh
 }}}
 
 
-Now you can use ssh to connect the notebook to the OP2  with the username “robotisop2”(Password 111111) and the IP adress  192.168.123.1. Run on the notebook
+Now you can use ssh to connect the notebook to the OP2  with the username “robotis”(Password 111111) and the IP adress  192.168.123.1. Run on the notebook
 {{{
 ssh robotis@192.168.123.1
 }}}
@@ -24,12 +24,12 @@ Now we set up an alias. Run
 {{{
 sudo nano /etc/hosts
 }}}
-and add the IP and  the computer name of OP2. You can find the computer name by opening a terminal on the OP2. The part between the @ : is the computer name. For robotis@robotis:~$ it is robotis. For the standard configuration, you can simply add the following line.
+and add the IP and the computer name of OP2. You can find the computer name by opening a terminal on the OP2. The part between the @ : is the computer name. For the default configuration robotis@//robotis//:~$ it is //robotis// and you can simply add the following line.
 
 //192.168.123.1		robotis//
 
 After you added the alias, save the file and close it.
-Now you should be able to connect to the OP2 (Password 111111)
+Now you should be able to connect to the OP2 (Password 111111) with
 {{{
 ssh robotis@robotis
 }}}
