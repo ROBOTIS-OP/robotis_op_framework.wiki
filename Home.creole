@@ -30,7 +30,7 @@ A complete list of tutorials can be found under [[robotis_op/tutorials | tutoria
 ||**Component** ||**ROS package/stack** ||
 ||Actuator Drivers ||[[robotis_op_ros_control | https://github.com/ROBOTIS-OP/robotis_op_ros_control]] ||
 ||Camera Driver ||[[robotis_op_camera | https://github.com/ROBOTIS-OP/robotis_op_camera]] ||
-||Simulation ||[[robotis_op_gazebo | https://github.com/ROBOTIS-OP/robotis_op_gazebo]] ||
+||Simulation ||[[robotis_op_gazebo | https://github.com/ROBOTIS-OP/robotis_op_simulation]] ||
 
 
 === High-Level Capabilities ===
